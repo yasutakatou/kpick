@@ -4,6 +4,10 @@
 
 `kpick` walks the operator through *namespace → pod → command* in three `fzf` prompts. You pick the namespace, you pick the pod, you pick one of the `kubectl` commands defined in a small YAML config (for example "shell (sh)" to drop into a shell on the selected pod), and `kpick` runs it.
 
+<img width="815" height="450" alt="exec" src="https://github.com/user-attachments/assets/227077c6-0fc5-4a2a-8317-f0d49ddee03b" />
+<br>
+<img width="815" height="450" alt="logs" src="https://github.com/user-attachments/assets/1a92b74a-5766-48f9-81a4-79d42a0f204e" />
+
 # Feature
 
 - **Three-Step Interactive Picker**
