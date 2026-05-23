@@ -1,0 +1,28 @@
+commands:
+  - name: "shell (sh) — Pod に sh で入る"
+    command: "exec -it {pod} -- sh"
+
+  - name: "shell (bash) — Pod に bash で入る"
+    command: "exec -it {pod} -- bash"
+
+  - name: "logs (follow) — ログを追従表示"
+    command: "logs -f {pod}"
+
+  - name: "logs (tail 100) — 直近 100 行のログ"
+    command: "logs --tail=100 {pod}"
+
+  - name: "describe — Pod の詳細を表示"
+    command: "describe pod {pod}"
+
+  - name: "events — namespace のイベント"
+    command: "get events --sort-by=.lastTimestamp"
+
+  - name: "env+ps — Pod 内で ps と env を実行"
+    command:
+      - exec
+      - -it
+      - "{pod}"
+      - --
+      - /bin/sh
+      - -c
+      - "ps -ef && echo --- && env"
